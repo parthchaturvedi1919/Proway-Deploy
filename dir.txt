@@ -1,0 +1,46 @@
+Proway/
+├─ .next/                      # Next.js build folder
+├─ node_modules/               # Installed packages
+├─ pages/
+│  ├─ api/                     # API routes (if any)
+│  ├─ _app.jsx                  # App wrapper (global styles, Navbar)
+│  ├─ _document.jsx             # Custom document
+│  ├─ index.jsx                 # Home page
+│  ├─ about.jsx                 # About page
+│  ├─ contact.jsx               # Contact page
+│  ├─ sustainability.jsx        # Sustainability page
+│  ├─ track-shipment.jsx        # Track Shipment page
+├─ public/
+│  ├─ img/                      # Images used in site
+│  │  ├─ logo.webp
+│  │  ├─ logo-light.webp
+│  │  ├─ ev.jpg
+│  │  ├─ cng.jpg
+│  │  ├─ lng.jpg
+│  │  └─ dhl.jpg
+│  ├─ fonts/                    # Any fonts
+├─ src/
+│  ├─ components/
+│  │  ├─ NextLink.jsx           # Custom Next.js Link component
+│  │  ├─ Navbar.jsx             # Navbar component
+│  │  ├─ SocialLinks.jsx        # Social media links
+│  │  ├─ ListItemLink.jsx       # For dropdown items
+│  │  └─ DropdownToggleLink.jsx # For dropdown toggle
+│  ├─ styles/
+│  │  ├─ Sustainability.module.css
+│  │  └─ ...other CSS modules
+│  ├─ assets/                   # Optional images or media used in React
+│  ├─ hooks/
+│  │  └─ useSticky.js           # Sticky navbar hook
+│  ├─ data.js/                     # Data files
+│  │
+│  ├─ plugins/                  # Optional JS plugins
+│  └─ theme/                    # Theme or constants
+├─ package.json
+├─ package-lock.json
+├─ jsconfig.json
+├─ next.config.js
+├─ .gitignore
+├─ LICENSE
+├─ README.md
+└─ .prettierrc.js

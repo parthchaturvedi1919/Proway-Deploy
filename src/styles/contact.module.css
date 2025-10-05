@@ -1,0 +1,217 @@
+/* Base */
+.contactPage {
+  position: relative;
+  background: url("/img/background.png") no-repeat center center fixed;
+  background-size: cover;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.5;
+  color: #0f172a;
+  font-family: "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* Overlay */
+.contactOverlay {
+  position: absolute; inset: 0;
+  background: rgba(15, 23, 42, 0.50);
+  z-index: 0;
+}
+
+/* Hero */
+.heroInner {
+  position: relative; z-index: 1; text-align: center;
+  padding: 2.5rem 1rem 1.5rem;
+  max-width: 1000px; margin: 0 auto;
+  color: #f8fafc;
+  font-family: "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+.heroInner h1 {
+  margin: 0 0 0.3rem;
+  font-size: clamp(1.4rem, 10vw, 1.8rem);
+  font-weight: 700; color: #f8fafc;
+  font-family: "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+.heroInner p {
+  margin: 0;
+  font-size: clamp(0.85rem, 0.95vw, 0.92rem);
+  color: #e2e8f0;
+  font-family: "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* Section */
+.section {
+  position: relative; z-index: 1;
+  max-width: 1000px;
+  margin: 0 auto; padding: 1.2rem 1rem 1.8rem;
+  font-family: "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* Grid wrapper */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin-top: 0.8rem;
+  align-items: stretch;
+  grid-auto-rows: 1fr;
+  font-family: "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+@media (min-width: 992px) {
+  .grid {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 1.2rem;
+    align-items: stretch;
+    grid-auto-rows: 1fr;
+  }
+  .formCard { grid-column: span 6; }
+  .infoCard { grid-column: span 6; }
+}
+
+@media (min-width: 1280px) {
+  .section { max-width: 1120px; }
+  .grid { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .formCard { grid-column: span 6; }
+  .infoCard { grid-column: span 6; }
+}
+
+/* Cards */
+.card {
+  background: #f8fafc;
+  border-radius: 10px;
+  padding: 0.95rem 1rem;
+  box-shadow: 0 8px 22px rgba(2, 6, 23, 0.08);
+  color: #0f172a;
+  font-size: 0.9rem;
+  border: 1px solid #e2e8f0;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  font-family: "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* Headings inside cards */
+.formCard h2, .infoCard h2 {
+  margin: 0 0 0.6rem;
+  font-size: 1.06rem; font-weight: 700; color: #0b1220;
+  font-family: "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* Form */
+.form { display: flex; flex-direction: column; gap: 0.65rem; flex: 1; font-family: "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+.row  { display: grid; grid-template-columns: 1fr; gap: 0.6rem; }
+@media (min-width: 600px) { .row { grid-template-columns: 1fr 1fr; } }
+
+.input, .textarea {
+  width: 100%;
+  padding: 0.65rem 0.8rem;
+  border-radius: 20px;
+  background: #ffffff;
+  color: #0f172a;
+  border: 1px solid #cbd5e1;
+  font-size: 0.88rem;
+  outline: none;
+  transition: box-shadow .12s ease, border-color .12s ease, background-color .12s ease;
+  font-family: "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+.input::placeholder, .textarea::placeholder {
+  color: #94a3b8;
+  font-size: 0.84rem;
+  font-family: "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+.input:focus, .textarea:focus {
+  border-color: #334155;
+  box-shadow: 0 0 0 3px rgba(51, 65, 85, 0.18);
+  background-color: #ffffff;
+}
+
+.textarea { min-height: 110px; resize: vertical; }
+
+/* Email field adjustments */
+.input[type="email"] {
+  min-width: 0;
+  font-variant-ligatures: none;
+  overflow: hidden;
+  text-overflow: clip;
+  white-space: nowrap;
+}
+
+/* Actions */
+.actions { display: flex; gap: 0.6rem; justify-content: flex-start; margin-top: 0.2rem; font-family: "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+@media (max-width: 600px) { .actions { justify-content: stretch; } }
+
+/* Button */
+.btnPrimary {
+  display: inline-flex; justify-content: center; align-items: center;
+  gap: .4rem;
+  padding: 0.65rem 0.95rem;
+  border-radius: 8px; border: none; cursor: pointer;
+  font-weight: 600; font-size: 0.9rem; color: #fff;
+  background: linear-gradient(180deg, #fb923c, #f97316);
+  box-shadow: 0 6px 14px rgba(249,115,22,.22);
+  transition: transform .12s ease, opacity .12s ease, box-shadow .15s ease, background .12s ease;
+  font-family: "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+.btnPrimary:hover { transform: translateY(-2px); background: linear-gradient(180deg, #ea580c, #f97316); }
+.btnPrimary:active { transform: translateY(0); }
+.btnPrimary[disabled] { opacity: .7; cursor: not-allowed; }
+
+/* Info list */
+.infoList {
+  list-style: none; padding: 0; margin: 0;
+  display: grid; gap: 0.55rem;
+  font-family: "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+.infoItem {
+  display: grid;
+  grid-template-columns: fit-content(8ch) 1fr;
+  gap: 0.5rem; padding: 0.55rem 0.7rem;
+  border-radius: 10px; background: #f1f5f9;
+  font-size: 0.88rem;
+  border: 1px solid #e2e8f0;
+  font-family: "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+.label { color: #0f172a; font-weight: 600; font-size: 0.88rem; font-family: "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+
+.infoItem a, .infoItem span {
+  color: #334155; text-decoration: none; font-size: 0.88rem;
+  overflow-wrap: anywhere; word-break: break-word;
+  font-family: "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+.infoItem a:hover { color: #0f172a; text-decoration: underline; }
+
+/* Badges */
+.badgesRow {
+  display: flex; justify-content: center; align-items: center;
+  gap: 0.5rem; flex-wrap: wrap; margin-top: 0.7rem;
+  font-family: "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+.badge {
+  font-size: 0.72rem; color: #fff; background: #475569;
+  padding: 0.3rem 0.55rem; border-radius: 999px;
+  font-family: "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* Disclaimer + submitted email line */
+.disclaimer { margin-top: 0.6rem; color: #475569; font-size: 0.82rem; font-family: "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+.submitNote {
+  margin-top: 0.3rem; font-size: 0.86rem; color: #334155;
+  overflow-wrap: anywhere; word-break: break-word;
+  font-family: "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* Small screens */
+@media (max-width: 480px) {
+  .heroInner { padding: 2rem 1rem 1.5rem; }
+  .textarea  { min-height: 100px; }
+  .infoItem  { grid-template-columns: 1fr; }
+}

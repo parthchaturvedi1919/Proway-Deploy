@@ -1,0 +1,273 @@
+/* ==========================
+   Services Page Styles
+========================== */
+
+.main {
+  padding: 1rem 0 2.5rem;
+  max-width: 100%;
+  margin: 0;
+  color: var(--ink);
+  background-image: url("/img/background.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  font-family: var(--ff-sans);
+}
+
+/* ==========================
+   Hero
+========================== */
+
+.hero {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto 1.2rem auto;
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(240, 240, 240, 0.95);
+  box-shadow: var(--shadow-md);
+  border-radius: 12px;
+  padding: 1rem 1rem 1.1rem;
+  backdrop-filter: blur(6px);
+}
+
+.hero :is(h1) {
+  text-align: left;
+  color: #012970;
+  font-size: calc(var(--fz-display) - 0.5rem);
+  font-weight: 800;
+  letter-spacing: var(--track-tight);
+  line-height: var(--lh-head);
+  margin: 0 0 0.4rem 0;
+}
+
+.hero :is(p) {
+  color: var(--ink-muted);
+  font-size: calc(var(--fz-body) - 0.05rem);
+  line-height: 1.55;
+  margin: 0 0 0.6rem 0;
+  text-align: justify;
+}
+
+/* ==========================
+   Detail List Wrapper
+========================== */
+
+.detailList {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ==========================
+   Detail Item (article)
+========================== */
+
+.detailItem {
+  display: grid;
+  grid-template-columns: 1.18fr 0.92fr;
+  gap: 1rem;
+  align-items: flex-start;
+  padding: 1rem;
+  border-radius: 12px;
+  background: #ffffff;
+  border: 1px solid rgba(240, 240, 240, 0.95);
+  box-shadow: var(--shadow-md);
+  color: var(--ink);
+  backdrop-filter: blur(6px);
+  margin: 0 auto 1.2rem auto;
+  scroll-margin-top: 72px;
+}
+
+/* ==========================
+   Detail Text Column
+========================== */
+
+.detailText :is(h2) {
+  font-size: calc(var(--fz-h2) - 0.25rem);
+  font-weight: 800;
+  color: #012970;
+  letter-spacing: var(--track-tight);
+  line-height: var(--lh-head);
+  margin: 0 0 0.35rem 0;
+}
+
+.subheading {
+  color: var(--ink);
+  font-size: calc(var(--fz-body) - 0.08rem);
+  font-weight: 600;
+  line-height: 1.35;
+  margin: 0 0 0.5rem 0;
+  opacity: 0.92;
+}
+
+.content :is(p) {
+  color: var(--ink);
+  font-size: calc(var(--fz-body) - 0.05rem);
+  line-height: 1.55;
+  margin: 0 0 0.65rem 0;
+  text-align: justify;
+}
+
+/* ==========================
+   Feature List
+========================== */
+
+.featureList {
+  list-style: none;
+  padding: 0;
+  margin: 0.2rem 0 0 0;
+}
+
+.featureList li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  margin: 0 0 0.45rem 0;
+  color: var(--ink);
+  font-size: calc(var(--fz-body) - 0.1rem);
+  line-height: 1.4;
+  position: relative;
+  padding-left: 1rem;
+}
+
+.featureList li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  top: 0.05rem;
+  color: #012970;
+  font-weight: 700;
+}
+
+/* ==========================
+   Media Column
+========================== */
+
+.detailMedia {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.detailImage {
+  width: 100%;
+  max-width: 90%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: var(--shadow-md);
+  object-fit: cover;
+}
+
+/* ==========================
+   Cards (optional reuse)
+========================== */
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto 1.5rem auto;
+}
+
+.serviceCard {
+  background: #ffffff;
+  padding: 0.8rem;
+  border-radius: 10px;
+  text-align: left;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+  cursor: pointer;
+  border: 1px solid rgba(240, 240, 240, 0.95);
+  color: var(--ink);
+}
+
+.serviceCard:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+  background: #ffffff;
+}
+
+.cardIcon {
+  width: 36px;
+  height: 36px;
+  margin-bottom: 0.65rem;
+  color: var(--primary, #012970);
+}
+
+.serviceCard h3 {
+  font-size: calc(var(--fz-h3) - 0.1rem);
+  font-weight: 700;
+  color: var(--ink-strong);
+  margin: 0 0 0.3rem 0;
+  letter-spacing: var(--track-tight);
+  line-height: var(--lh-tight);
+}
+
+.serviceCard p {
+  color: var(--ink-muted);
+  font-size: calc(var(--fz-body) - 0.08rem);
+  line-height: 1.45;
+  margin: 0;
+}
+
+/* ==========================
+   Responsive
+========================== */
+
+@media (max-width: 1024px) {
+  .detailItem {
+    grid-template-columns: 1fr 1fr;
+    gap: 0.9rem;
+    padding: 1rem;
+  }
+}
+
+@media (max-width: 900px) {
+  .detailItem {
+    grid-template-columns: 1fr;
+    text-align: left;
+  }
+  .detailMedia {
+    order: -1;
+  }
+  .detailImage {
+    max-width: 100%;
+    margin: 0;
+  }
+  .featureList li {
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero {
+    padding: 0.8rem;
+  }
+  .detailItem {
+    padding: 0.8rem;
+    gap: 0.7rem;
+    border-radius: 10px;
+  }
+  .detailText :is(h2) {
+    font-size: calc(var(--fz-h2) - 0.4rem);
+  }
+  .subheading {
+    font-size: calc(var(--fz-body) - 0.1rem);
+  }
+  .content :is(p) {
+    font-size: calc(var(--fz-body) - 0.08rem);
+  }
+  .featureList li {
+    font-size: calc(var(--fz-body) - 0.12rem);
+  }
+}
+
+/* ==========================
+   Variables and Typography
+========================== */
+.page {
+  font-size: 0.88rem !important;
+  font-family: "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif !important;
+}

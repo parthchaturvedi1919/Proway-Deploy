@@ -1,0 +1,16 @@
+{
+  "12345": {
+    "shipmentNumber": "12345",
+    "status": "In Transit",
+    "origin": "Mumbai",
+    "destination": "Delhi",
+    "expectedDelivery": "2025-10-05"
+  },
+  "67890": {
+    "shipmentNumber": "67890",
+    "status": "Delivered",
+    "origin": "Bangalore",
+    "destination": "Chennai",
+    "expectedDelivery": "2025-09-28"
+  }
+}

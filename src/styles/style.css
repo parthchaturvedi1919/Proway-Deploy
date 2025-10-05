@@ -1,0 +1,203 @@
+/* ==========================
+   Brand Utilities
+========================== */
+.text-main {
+  color: #012970 !important; /* Main brand color */
+}
+
+.primary-bg {
+  background: #012970 !important;
+}
+
+.text-justify {
+  text-align: justify !important;
+}
+
+/* Smooth font transitions */
+body, button, input, textarea {
+  font-family: "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Hover effects on heading links */
+.link h3:hover,
+.link:hover h4 {
+  color: #012970 !important;
+}
+
+/* Section headings style */
+section h2,
+section h1 {
+  font-weight: 700;
+  color: #012970 !important;
+  letter-spacing: -0.3px;
+}
+
+/* Navbar item and "other" section padding */
+.nav-item .nav-link,
+.navbar-other {
+  padding: 1.2em !important;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  letter-spacing: 0.2px;
+}
+
+/* Dropdown menu minimum width */
+.dropdown-menu {
+  min-width: auto !important;
+}
+
+/* Link hover and active states */
+.nav-link:hover,
+.nav-link.active,
+.nav-link:focus,
+.navbar-nav .nav-link.activate,
+.dropdown-item.activate,
+.dropdown-item:hover,
+.dropdown-item:focus {
+  color: #012970 !important;
+}
+
+/* Transparent navbar without fixed position padding reset */
+.navbar-expand-lg.transparent:not(.fixed) {
+  padding: 0 !important;
+}
+
+/* Video container settings */
+.video-container video {
+  width: 100%;
+  height: 80%;
+  position: absolute;
+  object-fit: cover;
+  z-index: -3;
+}
+
+/* Widget links hover style */
+.widget ul li a:hover {
+  color: #012970 !important;
+  text-decoration: underline !important;
+}
+
+/* ==========================
+   Global Variables
+========================== */
+:root {
+  /* Font families */
+  --ff-sans: "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  /* Fluid sizes via clamp() */
+  --fz-display: clamp(2rem, 2vw + 1.5rem, 3rem);      /* H1 hero */ /* [web:29] */
+  --fz-h2:      clamp(1.5rem, 1.2vw + 1.1rem, 2.25rem); /* section */ /* [web:22] */
+  --fz-h3:      clamp(1.25rem, 0.8vw + 1rem, 1.75rem);  /* card titles */ /* [web:21] */
+  --fz-body:    clamp(0.95rem, 0.35vw + 0.85rem, 1.05rem); /* paragraphs */ /* [web:24] */
+  --fz-small:   clamp(0.85rem, 0.25vw + 0.75rem, 0.95rem);  /* meta text */ /* [web:23] */
+
+  /* Line heights */
+  --lh-tight: 1.2;
+  --lh-head: 1.25;
+  --lh-body: 1.55;
+
+  /* Letter spacing (optional) */
+  --track-tight: -0.01em;
+  --track-normal: 0;
+
+  /* Keep all original colors intact */
+  --bg: #0b1020;
+  --bg-elev: #0e162a;
+  --surface: #0f172a;
+  --card: #0f1b33;
+  --muted: #94a3b8;
+  --text: #e5e7eb;
+  --heading: #f8fafc;
+  --brand: #fb923c;
+  --brand-strong: #f97316;
+  --accent: #ff3a36;
+  --ring: rgba(251, 146, 60, 0.45);
+  --shadow-lg: 0 20px 50px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 12px 30px rgba(0, 0, 0, 0.25);
+  --shadow-sm: 0 8px 18px rgba(0, 0, 0, 0.2);
+  --radius: 14px;
+  --radius-sm: 10px;
+  --radius-lg: 18px;
+  --bg: #0b0c10;
+  --card: #0e1016;
+  --text: #eaf0ff;
+  --muted: #b6c3e0;
+  --brand: #3b82f6;
+  --brand-2: #22c55e;
+  --accent: #ff3a36;
+  --ring: rgba(59,130,246,.4);
+  --card-r: 12px;
+  --ring: 2px;
+  --brand-start: #6366f1;
+  --brand-end: #22d3ee;
+  --ink: #0f172a;
+  --muted: #475569;
+  --glass-top: rgba(255,255,255,0.92);
+  --glass-bot: rgba(255,255,255,0.78);
+  --shadow-1: 0 .5px .5px rgba(0,0,0,.05), 0 4px 12px rgba(0,0,0,.06);
+  --shadow-2: 0 1px 2px rgba(0,0,0,.06), 0 10px 22px rgba(0,0,0,.12);
+}
+
+/* ==========================
+   Global Resets
+========================== */
+* {
+  box-sizing: border-box;
+}
+
+/* Better typography rendering globally */
+html, body {
+  font-family: var(--ff-sans);
+  font-weight: 400;
+  line-height: var(--lh-body);
+  letter-spacing: 0.2px;
+  text-rendering: optimizeLegibility;
+}
+
+/* Mobile-only frosted offcanvas */
+@media (max-width: 991.98px) {
+  /* Offcanvas panel */
+  #offcanvas-nav.offcanvas {
+    background: rgba(8, 15, 35, 0.55) !important;
+    -webkit-backdrop-filter: blur(14px) saturate(120%);
+    backdrop-filter: blur(14px) saturate(120%);
+    border-right: 1px solid rgba(255, 255, 255, 0.22);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+  }
+
+  /* Optional: slightly lighter inner surface */
+  #offcanvas-nav .offcanvas-body {
+    background: linear-gradient(
+      to bottom,
+      rgba(255, 255, 255, 0.06),
+      rgba(255, 255, 255, 0.03)
+    );
+    border-radius: 0;
+  }
+
+  /* Menu items readable on frosted bg */
+  #offcanvas-nav .nav-link,
+  #offcanvas-nav .dropdown-item {
+    color: rgba(255, 255, 255, 0.95) !important;
+  }
+  #offcanvas-nav .nav-link:hover,
+  #offcanvas-nav .dropdown-item:hover {
+    color: #fff !important;
+    background: rgba(255, 255, 255, 0.06);
+  }
+
+  /* Close button visibility on frosted surface */
+  #offcanvas-nav .btn-close.btn-close-white {
+    filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.35));
+  }
+}
+
+/* Optional: frosted backdrop behind sheet */
+@media (max-width: 991.98px) {
+  .offcanvas-backdrop.show {
+    background-color: rgba(8, 10, 20, 0.35) !important;
+    -webkit-backdrop-filter: blur(3px);
+    backdrop-filter: blur(3px);
+  }
+}
